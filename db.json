@@ -1,0 +1,185 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Boat Airdopes 441",
+      "price": 1999,
+      "category": "Accessories",
+      "rating": 4.2,
+      "stock": 30,
+      "brand": "Boat"
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy S23",
+      "price": 74999, 
+      "category": "Mobiles",
+      "rating": 4.6,
+      "stock": 15,
+      "brand": "Samsung"
+    },
+    {
+      "id": "3",
+      "title": "OnePlus 11R",
+      "price": 42999,
+      "category": "Mobiles",
+      "rating": 4.5,
+      "stock": 20,
+      "brand": "OnePlus"
+    },
+    {
+      "id": "4",
+      "title": "HP Pavilion Laptop",
+      "price": 59999,
+      "category": "Laptops",
+      "rating": 4.4,
+      "stock": 8,
+      "brand": "HP"
+    },
+    {
+      "id": "5",
+      "title": "Dell Inspiron 15",
+      "price": 55999,
+      "category": "Laptops",
+      "rating": 4.3,
+      "stock": 10,
+      "brand": "Dell"
+    },
+    {
+      "id": "6",
+      "title": "MacBook Air M2",
+      "price": 104999,
+      "category": "Laptops",
+      "rating": 4.9,
+      "stock": 5,
+      "brand": "Apple"
+    },
+    {
+      "id": "7",
+      "title": "Sony WH-1000XM5 Headphones",
+      "price": 29990,
+      "category": "Accessories",
+      "rating": 4.8,
+      "stock": 18,
+      "brand": "Sony"
+    },
+    {
+      "id": "8",
+      "title": "Boat Airdopes 441",
+      "price": 1999,
+      "category": "Accessories",
+      "rating": 4.2,
+      "stock": 30,
+      "brand": "Boat"
+    },
+    {
+      "id": "9",
+      "title": "JBL Charge 5 Speaker",
+      "price": 14999,
+      "category": "Accessories",
+      "rating": 4.6,
+      "stock": 22,
+      "brand": "JBL"
+    },
+    {
+      "id": "10",
+      "title": "Apple Watch Series 9",
+      "price": 45900,
+      "category": "Wearables",
+      "rating": 4.7,
+      "stock": 14,
+      "brand": "Apple"
+    },
+    {
+      "id": "11",
+      "title": "Boat Smartwatch Wave",
+      "price": 2499,
+      "category": "Wearables",
+      "rating": 4.1,
+      "stock": 40,
+      "brand": "Boat"
+    },
+    {
+      "id": "12",
+      "title": "Samsung Galaxy Watch 6",
+      "price": 32999,
+      "category": "Wearables",
+      "rating": 4.5,
+      "stock": 12,
+      "brand": "Samsung"
+    },
+    {
+      "id": "13",
+      "title": "Logitech Wireless Mouse",
+      "price": 899,
+      "category": "Accessories",
+      "rating": 4.3,
+      "stock": 50,
+      "brand": "Logitech"
+    },
+    {
+      "id": "14",
+      "title": "Lenovo Gaming Keyboard",
+      "price": 1799,
+      "category": "Accessories",
+      "rating": 4.4,
+      "stock": 25,
+      "brand": "Lenovo"
+    },
+    {
+      "id": "15",
+      "title": "Canon EOS 1500D DSLR",
+      "price": 42999,
+      "category": "Cameras",
+      "rating": 4.6,
+      "stock": 9,
+      "brand": "Canon"
+    },
+    {
+      "id": "16",
+      "title": "Sony Alpha A6400",
+      "price": 78999,
+      "category": "Cameras",
+      "rating": 4.8,
+      "stock": 7,
+      "brand": "Sony"
+    },
+    {
+      "id": "17",
+      "title": "Mi Power Bank 20000mAh",
+      "price": 2199,
+      "category": "Accessories",
+      "rating": 4.5,
+      "stock": 35,
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "18",
+      "title": "Samsung 27-inch Monitor",
+      "price": 15999,
+      "category": "Electronics",
+      "rating": 4.4,
+      "stock": 11,
+      "brand": "Samsung"
+    },
+    {
+      "id": "19",
+      "title": "LG 43-inch Smart TV",
+      "price": 36999,
+      "category": "Electronics",
+      "rating": 4.5,
+      "stock": 6,
+      "brand": "LG"
+    },
+    {
+      "id": "20",
+      "title": "Fire TV Stick 4K",
+      "price": 4999,
+      "category": "Electronics",
+      "rating": 4.7,
+      "stock": 28,
+      "brand": "Amazon"
+    }
+    
+  ]
+}
